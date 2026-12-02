@@ -11,7 +11,7 @@ I turn raw data into clear, actionable insights through well-structured queries,
 | **SQL** | Writing complex queries for data extraction, transformation, and analysis |
 | **Power BI** | Building interactive dashboards and reports; data modeling and DAX |
 | **Excel** | Advanced data cleaning, analysis, and reporting |
-| **Statistics** | Hypothesis testing, regression analysis, and data modeling |
+| **Statistics** | Hypothesis testing, regression analysis |
 | **Python** | Data analysis and automation, with AI-assisted development |
 
 ## Education
