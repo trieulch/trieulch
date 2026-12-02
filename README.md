@@ -16,7 +16,7 @@ I turn raw data into clear, actionable insights through well-structured queries,
 
 ## Education
 
-**Bachelor of Industrial Systems Engineering**
+**Bachelor of Logistics and Supply Chain Management**
 Ho Chi Minh City University of Technology
 
 ## Connect With Me
